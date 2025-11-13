@@ -1,16 +1,43 @@
-# React + Vite
+# Food-Emoji
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React project built with Vite and styled using Tailwind CSS. This app features an emoji search with meme cards displayed in a responsive grid layout.
 
-Currently, two official plugins are available:
+## Installation and Setup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. Create the React project using Vite:  
 
-## React Compiler
+   Enter `food-emoji` as the project name when prompted.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Navigate into the project folder and install Tailwind CSS with the Vite plugin:  
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Update `vite.config.js` to include the necessary plugins:  
+
+
+4. Import Tailwind in `index.css`:  
+
+
+5. Clean up the default starter files (`index.css`, `App.jsx`, `main.jsx`) to prepare for custom development.
+
+## Folder Structure
+
+src/
+components/
+Navbar.jsx
+SearchBar.jsx
+MemeCard.jsx
+pages/
+Home.jsx
+App.jsx
+index.css
+
+
+## Development Overview
+
+- Built a responsive **Navbar** stretched to the width of the meme grid.  
+- Created a **Search Bar** component for filtering emojis and memes.  
+- Developed **Meme Card** and **Meme Grid** components to display fetched meme data.  
+- Used the **useEffect** hook inside `Home.jsx` to fetch data from an API.  
+- Implemented search functionality to filter meme results dynamically.  
+- Assembled all components within `Home.jsx` to complete the UI.
+
